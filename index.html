@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saffron The Restaurant | Authentic Taste & Royal Dining</title>
+    <meta name="description" content="Saffron The Restaurant - Amritpuram. Experience the authentic taste of North Indian, Chinese, and Biryani in a royal dining setting.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i data-lucide="utensils-crossed"></i></span>
+                <span class="logo-text">Saffron</span>
+            </a>
+            
+            <div class="nav-links" id="nav-links">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#reserve" class="btn btn-primary btn-sm">Reserve a Table</a>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+                    <i data-lucide="sun"></i>
+                </button>
+            </div>
+
+            <button class="menu-toggle" id="menu-toggle">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content fade-in">
+                <p class="hero-tagline">Welcome to Saffron</p>
+                <h1 class="hero-title">Experience Authentic Taste <br><span>& Royal Dining</span></h1>
+                <p class="hero-subtitle">Savor the finest North Indian, Chinese, and Biryani delicacies in an ambiance that reflects true hospitality.</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                    <a href="#reserve" class="btn btn-outline">Reserve a Table</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Featured Dishes Section -->
+        <section class="section" id="menu">
+            <div class="container">
+                <h2 class="section-title fade-in">Our Signature Dishes</h2>
+                <p class="section-subtitle fade-in">A curated selection of our most beloved authentic recipes, crafted with premium ingredients and royal spices.</p>
+                
+                <div class="dish-grid">
+                    <!-- Dish 1 -->
+                    <div class="dish-card fade-in">
+                        <div class="dish-img">
+                            <img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?q=80&w=800" alt="Royal Chicken Biryani">
+                            <span class="dish-badge">Bestseller</span>
+                        </div>
+                        <div class="dish-content">
+                            <h3>Royal Chicken Biryani</h3>
+                            <p>Aromatic basmati rice cooked with tender chicken, infused with saffron and traditional spices.</p>
+                            <div class="dish-footer">
+                                <span class="price">₹450</span>
+                                <button class="btn btn-outline btn-sm">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dish 2 -->
+                    <div class="dish-card fade-in" style="transition-delay: 0.1s;">
+                        <div class="dish-img">
+                            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=800" alt="Paneer Butter Masala">
+                        </div>
+                        <div class="dish-content">
+                            <h3>Shahi Paneer Butter Masala</h3>
+                            <p>Soft cottage cheese cubes in a rich, creamy tomato and cashew gravy.</p>
+                            <div class="dish-footer">
+                                <span class="price">₹380</span>
+                                <button class="btn btn-outline btn-sm">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dish 3 -->
+                    <div class="dish-card fade-in" style="transition-delay: 0.2s;">
+                        <div class="dish-img">
+                            <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?q=80&w=800" alt="Chilli Chicken">
+                        </div>
+                        <div class="dish-content">
+                            <h3>Chilli Chicken Dry</h3>
+                            <p>Crispy marinated chicken tossed in tangy, spicy Chinese sauces with bell peppers.</p>
+                            <div class="dish-footer">
+                                <span class="price">₹350</span>
+                                <button class="btn btn-outline btn-sm">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dish 4 -->
+                    <div class="dish-card fade-in" style="transition-delay: 0.3s;">
+                        <div class="dish-img">
+                            <img src="https://images.unsplash.com/photo-1626779872592-3bc11f5e27a6?q=80&w=800" alt="Special North Indian Thali">
+                        </div>
+                        <div class="dish-content">
+                            <h3>Rajwada Thali</h3>
+                            <p>A complete authentic meal featuring assorted curries, dal makhani, breads, and dessert.</p>
+                            <div class="dish-footer">
+                                <span class="price">₹550</span>
+                                <button class="btn btn-outline btn-sm">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 3rem;">
+                    <a href="#menu" class="btn btn-primary">View Full Menu</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section class="section" id="about" style="background-color: #050505;">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-content fade-in">
+                        <h2 class="section-title" style="text-align: left;">A Legacy of <br>Authentic Taste</h2>
+                        <p class="about-text">Located in the heart of Amritpuram, Saffron The Restaurant brings you a culinary journey through the rich heritage of North India, the fiery woks of China, and the aromatic dastarkhwans of the Nawabs.</p>
+                        <p class="about-text">Our master chefs use generations-old recipes, premium saffron, and authentic spices to recreate the royal dining experience. Whether it's our signature biryanis or creamy paneer delicacies, every dish tells a story of tradition.</p>
+                        <p class="about-text">Experience elegant ambiance, warm hospitality, and flavors that linger.</p>
+                        
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <h4 class="stat-number">15+</h4>
+                                <p class="stat-label">Years of Culinary Excellence</p>
+                            </div>
+                            <div class="stat-item">
+                                <h4 class="stat-number">100+</h4>
+                                <p class="stat-label">Authentic Dishes</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image fade-in">
+                        <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=800" alt="Saffron Restaurant Interior">
+                        <div class="about-badge">
+                            <i data-lucide="award"></i>
+                            <span>Premium Dining<br>Experience</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="section" id="gallery">
+            <div class="container">
+                <h2 class="section-title fade-in">Our Gallery</h2>
+                <p class="section-subtitle fade-in">A glimpse into our vibrant ambiance and exquisite culinary creations.</p>
+                
+                <div class="gallery-grid">
+                    <div class="gallery-item fade-in">
+                        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=800" alt="Restaurant Ambiance">
+                        <div class="gallery-overlay">
+                            <i data-lucide="zoom-in"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item fade-in" style="transition-delay: 0.1s;">
+                        <img src="https://images.unsplash.com/photo-1589302168068-964664d93cb0?q=80&w=800" alt="Premium Thali">
+                        <div class="gallery-overlay">
+                            <i data-lucide="zoom-in"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item fade-in" style="transition-delay: 0.2s;">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=800" alt="Restaurant Table Setting">
+                        <div class="gallery-overlay">
+                            <i data-lucide="zoom-in"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item fade-in" style="transition-delay: 0.3s;">
+                        <img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?q=80&w=800" alt="Appetizers">
+                        <div class="gallery-overlay">
+                            <i data-lucide="zoom-in"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item wide fade-in" style="transition-delay: 0.4s;">
+                        <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?q=80&w=1200" alt="Fine Dining Experience">
+                        <div class="gallery-overlay">
+                            <i data-lucide="zoom-in"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section class="section" id="reviews" style="background-color: #0d0d0d;">
+            <div class="container">
+                <h2 class="section-title fade-in">Guest Experiences</h2>
+                <p class="section-subtitle fade-in">Hear what our patrons have to say about their dining experience with us.</p>
+                
+                <div class="reviews-grid">
+                    <div class="review-card fade-in">
+                        <div class="stars">
+                            <i data-lucide="star" fill="currentColor"></i>
+                            <i data-lucide="star" fill="currentColor"></i>
+                            <i data-lucide="star" fill="currentColor"></i>
+                            <i data-lucide="star" fill="currentColor"></i>
+                            <i data-lucide="star" fill="currentColor"></i>
+                        </div>
+                        <p class="review-text">"Absolutely the best North Indian food in Amritpuram! The Royal Chicken Biryani was aromatic and perfectly cooked. The ambiance makes you feel like royalty."</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">RA</div>
+                            <div>
+                                <h4>Rahul Anand</h4>
+                                <span>Local Guide</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="review-card fade-in" style="transition-delay: 0.1s;">
+                        <div class="stars">
+                            <i data-lucide="star" fill="currentColor"></i>
+                            <i data-lucide="star" fill="currentColor"></i>
+                            <i data-lucide="star" fill="currentColor"></i>
+                            <i data-lucide="star" fill="currentColor"></i>
+                            <i data-lucide="star"></i>
+                        </div>
+                        <p class="review-text">"Visited for an anniversary dinner. The Rajwada Thali was expansive and delicious. Staff was very courteous. Highly recommend booking in advance on weekends!"</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">SK</div>
+                            <div>
+                                <h4>Sneha Kapoor</h4>
+                                <span>Food Blogger</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="review-card fade-in" style="transition-delay: 0.2s;">
+                        <div class="stars">
+                            <i data-lucide="star" fill="currentColor"></i>
+                            <i data-lucide="star" fill="currentColor"></i>
+                            <i data-lucide="star" fill="currentColor"></i>
+                            <i data-lucide="star" fill="currentColor"></i>
+                            <i data-lucide="star" fill="currentColor"></i>
+                        </div>
+                        <p class="review-text">"Their Chinese starters are a hidden gem! The Chilli Chicken is perfectly crispy. The blend of beautiful decor and amazing food makes it our go-to spot."</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">VM</div>
+                            <div>
+                                <h4>Vikram Mehta</h4>
+                                <span>Regular Patron</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info fade-in">
+                        <h2 class="section-title" style="text-align: left;">Visit Us</h2>
+                        <p class="contact-desc">Ready to experience authentic flavors? Visit us or get in touch for reservations and private events.</p>
+                        
+                        <div class="info-item">
+                            <div class="info-icon"><i data-lucide="map-pin"></i></div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>123 Royal Avenue, Food District, Amritpuram - 400012</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon"><i data-lucide="phone"></i></div>
+                            <div>
+                                <h4>Reservations</h4>
+                                <p>+91 98765 43210</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon"><i data-lucide="mail"></i></div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>dine@saffronrestaurant.com</p>
+                            </div>
+                        </div>
+                        
+                        <a href="#reserve" class="btn btn-primary" style="margin-top: 2rem;">Book a Table</a>
+                    </div>
+                    
+                    <div class="contact-map fade-in">
+                        <!-- Placeholder for visual Google Maps representation -->
+                        <div class="map-placeholder">
+                            <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?q=80&w=800" alt="Map Location" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.7;">
+                            <div class="map-marker">
+                                <i data-lucide="map-pin"></i>
+                                <span>Saffron</h2>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sections will go here -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <h3 class="footer-title">Saffron The Restaurant</h3>
+                <p>Experience the authentic taste of North Indian, Chinese, and Biryani in a royal dining setting. Amritpuram's finest culinary destination.</p>
+                <div class="social-links">
+                    <a href="#"><i data-lucide="facebook"></i></a>
+                    <a href="#"><i data-lucide="instagram"></i></a>
+                    <a href="#"><i data-lucide="twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4 class="footer-heading">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4 class="footer-heading">Opening Hours</h4>
+                <ul class="footer-hours">
+                    <li><span>Mon - Fri:</span> 11:00 AM - 11:00 PM</li>
+                    <li><span>Sat - Sun:</span> 11:00 AM - 12:00 AM</li>
+                    <li class="holiday">Public Holidays: <br>12:00 PM - 12:00 AM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Saffron The Restaurant. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
